@@ -218,6 +218,46 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
+        AAAI 2027 (CCF-A)
+      </div>
+      <a href="https://arxiv.org/abs/2607.24280"><img src='images/MAPD.png' alt="sym" width="100%"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  
+  **<img src="../images/qwen.svg" alt="icon" style="height:22px; vertical-align:middle;"> From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search.**  
+  
+  🧑‍💻 <ins>**Junlin Liu**</ins>, Chunji Lv, Jiangwang Chen, Zixin Song, Shuaiyu Zhou, Xingjian Wu, Kailin Jiang, <br>Jinyang Wu, Bohan yu, Chenxi Zhou, Xiao Yang, Da Zhu, Guanjun Jiang.
+  <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
+   <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
+    <span class="paper-topic">Agentic Search</span>
+    <span class="paper-topic">On-Policy Self-Distillation</span>
+    <span class="paper-topic">Multi-Agent Systems</span>
+     <a class="paper-badge"
+       href="https://huggingface.co/papers/2607.24280"
+       target="_blank"
+       rel="noopener noreferrer">
+      🤗 #3 Paper of the Day
+    </a>
+  </div>
+  
+[<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.24280){:.btn-link .btn-paper}
+[<img src="images/icon/github.svg" alt=""> Code](https://github.com/AaronLiu0702/MAPD){:.btn-link .btn-code}
+[<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2607.24280){:.btn-link .btn-hf}
+<a href="#" class="btn-link btn-bib" data-bib-key="liu2026proprietary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
+[![Stars](https://img.shields.io/github/stars/AaronLiu0702/MAPD?style=flat&label=Stars)](https://github.com/AaronLiu0702/MAPD)
+[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.24280.json)](https://arxiv.org/abs/2607.24280)
+  </div>
+</div>
+
+
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
         ACL 2026 (CCF-A)
       </div>
       <a href="https://amo-bench.github.io/"><img src='images/paper_overview/AMO-Bench.png' alt="sym" width="100%"></a>
@@ -307,46 +347,6 @@
 [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.28026){:.btn-link .btn-paper}
 <a href="#" class="btn-link btn-bib" data-bib-key="wu2026contrastive"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.28026.json)](https://arxiv.org/abs/2607.28026)
-  </div>
-</div>
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (CCF-A)
-      </div>
-      <a href="https://arxiv.org/abs/2607.24280"><img src='images/MAPD.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/qwen.svg" alt="icon" style="height:22px; vertical-align:middle;"> From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search.**  
-  
-  🧑‍💻 <ins>**Junlin Liu**</ins>, Chunji Lv, Jiangwang Chen, Zixin Song, Shuaiyu Zhou, Xingjian Wu, Kailin Jiang, <br>Jinyang Wu, Bohan yu, Chenxi Zhou, Xiao Yang, Da Zhu, Guanjun Jiang.
-  <br>
-  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
-   <div class="paper-topics">
-    <span class="paper-topic"><b>CCF-A</b></span>
-    <span class="paper-topic">Agentic Search</span>
-    <span class="paper-topic">On-Policy Self-Distillation</span>
-    <span class="paper-topic">Multi-Agent Systems</span>
-     <a class="paper-badge"
-       href="https://huggingface.co/papers/2607.24280"
-       target="_blank"
-       rel="noopener noreferrer">
-      🤗 #3 Paper of the Day
-    </a>
-  </div>
-  
-[<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.24280){:.btn-link .btn-paper}
-[<img src="images/icon/github.svg" alt=""> Code](https://github.com/AaronLiu0702/MAPD){:.btn-link .btn-code}
-[<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2607.24280){:.btn-link .btn-hf}
-<a href="#" class="btn-link btn-bib" data-bib-key="liu2026proprietary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
-[![Stars](https://img.shields.io/github/stars/AaronLiu0702/MAPD?style=flat&label=Stars)](https://github.com/AaronLiu0702/MAPD)
-[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.24280.json)](https://arxiv.org/abs/2607.24280)
   </div>
 </div>
 
