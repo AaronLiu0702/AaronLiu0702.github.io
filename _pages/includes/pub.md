@@ -146,6 +146,11 @@
     box-shadow: 0 6px 14px rgba(0,0,0,0.04);
     scrollbar-width: thin;  /* Firefox 适配 */
   }
+
+  .news-scroll .btn-link {
+    padding: 1px 6px;
+    margin-right: 1px;
+  }
   </style>
 
 # 🔥 News
