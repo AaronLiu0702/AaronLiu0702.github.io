@@ -151,6 +151,7 @@
 # 🔥 News
 
 <div class="news-scroll" markdown="1">
+  - **2026.12:**  🎉  Five papers have been accepted by **AAAI 2027**! [**MAPD**](https://arxiv.org/abs/2607.24280), [**General365**](https://general365.github.io/), [**CRPO**](https://arxiv.org/abs/2607.28026), [**DecoEvo**](https://arxiv.org/abs/2607.25675), and [**PReM**](https://arxiv.org/abs/2607.14327)! See you in Montreal 🇨🇦!
   - **2026.11:**  🥂  Invited to AntGroup **<span style="color:red">Ant-Star</span>** Academic Open Day! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/mb67NROUDAmB0QtQtRm80A){:.btn-link .btn-blog}
   - **2026.11:**  🚀  [**Ling-3.2-Air**](https://x.com/AntLingAGI/status/2124891223597240338) (124B-A5B, multimodal) is released! So proud to have contributed to it! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g){:.btn-link .btn-blog} [<img src="images/icon/x.svg" alt="">](https://x.com/AntLingAGI/status/2124891223597240338){:.btn-link .btn-x} [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/inclusionAI/Ling-3.2-air){:.btn-link .btn-hf} [<img src='images/icon/modelscope.svg' alt=""> MS](https://modelscope.cn/models/inclusionAI/Ling-3.2-air){:.btn-link .btn-ms}
   - **2026.11:**  🚀  [**Ling-3.2-Flash**](https://x.com/AntLingAGI/status/2118428246664761379) (a native multimodal model) is out! So proud to have contributed to it! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/k1AUP6MNS0zqtcc92idrcg){:.btn-link .btn-blog} [<img src="images/icon/x.svg" alt="">](https://x.com/AntLingAGI/status/2118428246664761379){:.btn-link .btn-x}
@@ -251,7 +252,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        AAAI 2027 (CCF-A)
       </div>
       <a href="https://general365.github.io/"><img src='images/General365.png' alt="sym" width="100%"></a>
     </div>
@@ -262,7 +263,9 @@
   
   🧑‍💻 <ins>**Junlin Liu**</ins>, Shengnan An, Shuang Zhou, Dan Ma, Shixiong Luo, Ying Xie, Yuan Zhang, Wenling Yuan, Yifan Zhou, Xiaoyu Li, Ziwen Wang, Xuezhi Cao, Xunliang Cai.
   <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
   <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
     <span class="paper-topic">General Reasoning</span>
     <span class="paper-topic">LLM Evaluation</span>
   </div>
@@ -283,7 +286,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        AAAI 2027 (CCF-A)
       </div>
       <a href="https://arxiv.org/abs/2607.28026"><img src='images/CRPO.png' alt="sym" width="100%"></a>
     </div>
@@ -294,7 +297,9 @@
   
   🧑‍💻 Xingjian Wu*, <ins>**Junlin Liu***</ins>, Xingchen Liu, Xuhang Zhu, Jianing Wang, Linsen Guo, Xiaoyu Li, <br>Xuezhi Cao, Xunliang Cai.
   <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
   <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
     <span class="paper-topic">Agentic RL</span>
     <span class="paper-topic">On-Policy Self-Distillation</span>
     <span class="paper-topic">Contrastive Policy Optimization</span>
@@ -311,7 +316,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        AAAI 2027 (CCF-A)
       </div>
       <a href="https://arxiv.org/abs/2607.24280"><img src='images/MAPD.png' alt="sym" width="100%"></a>
     </div>
@@ -322,7 +327,9 @@
   
   🧑‍💻 <ins>**Junlin Liu**</ins>, Chunji Lv, Jiangwang Chen, Zixin Song, Shuaiyu Zhou, Xingjian Wu, Kailin Jiang, <br>Jinyang Wu, Bohan yu, Chenxi Zhou, Xiao Yang, Da Zhu, Guanjun Jiang.
   <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
    <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
     <span class="paper-topic">Agentic Search</span>
     <span class="paper-topic">On-Policy Self-Distillation</span>
     <span class="paper-topic">Multi-Agent Systems</span>
@@ -349,7 +356,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        AAAI 2027 (CCF-A)
       </div>
       <a href="https://arxiv.org/abs/2607.25675"><img src='images/paper_overview/Decoevo.png' alt="sym" width="100%"></a>
     </div>
@@ -360,7 +367,9 @@
   
   🧑‍💻 Jiangwang Chen\*, Zixin Song\*, <ins>**Junlin Liu**\*</ins>, Shuaiyu Zhou, Haiyan Wu, Haihan Shi, Chenxi Zhou, Hanqing Li, Xiao Yang, Da Zhu, Guanjun Jiang.
   <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
   <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
     <span class="paper-topic">LLM Agents</span>
     <span class="paper-topic">Self-Evolving Agent</span>
     <span class="paper-topic">Skill and Rubric Learning</span>
@@ -580,7 +589,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        AAAI 2027 (CCF-A)
       </div>
       <a href="https://arxiv.org/abs/2607.14327"><img src='images/PReM.png' alt="sym" width="100%"></a>
     </div>
@@ -591,7 +600,9 @@
   
   🧑‍💻 Bohan Yu*, Lei Shen*, Chenxi Zhou, Chen Han, <ins>**Junlin Liu**</ins>, Wenbo Su, Yu Cheng, Bo Zheng.
   <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
   <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
     <span class="paper-topic">Long-Context LLM</span>
     <span class="paper-topic">Context Compression</span>
     <span class="paper-topic">LLM Memory</span>
