@@ -235,7 +235,7 @@
   /* ===== Publications 分组滚动框（对齐活动图样式）===== */
   .pub-scroll {
     position: relative;
-    max-height: 660px;
+    max-height: 645px;
     overflow-y: auto;
     padding: 4px 18px;
     margin-bottom: 1.5em;
