@@ -231,6 +231,51 @@
       display: none;
     }
   }
+
+  /* ===== Publications 分组滚动框（对齐活动图样式）===== */
+  .pub-scroll {
+    max-height: 660px;
+    overflow-y: auto;
+    padding: 4px 18px;
+    margin-bottom: 1.5em;
+    border: 1px solid #eaeaea;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 6px 14px rgba(0, 0, 0, 0.04);
+    scrollbar-width: thin;
+  }
+
+  .pub-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .pub-scroll::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 4px;
+  }
+
+  .pub-scroll::-webkit-scrollbar-thumb:hover {
+    background: #c4c4c4;
+  }
+
+  .pub-scroll .paper-box {
+    padding: 1.4em 0;
+  }
+
+  .pub-scroll .paper-box:first-child {
+    padding-top: 1.1em;
+  }
+
+  .pub-scroll .paper-box:last-child {
+    border-bottom: none;
+  }
+
+  @media (max-width: 768px) {
+    .pub-scroll {
+      max-height: 520px;
+      padding: 4px 14px;
+    }
+  }
   </style>
 
 # 🔥 News
@@ -301,6 +346,7 @@
 
 <h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">8</span></h2>
 
+<div class="pub-scroll">
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
@@ -555,11 +601,13 @@
   <a href="#" class="btn-link btn-bib" data-bib-key="li2026evolutionary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
   </div>
 </div>
+</div>
 
 
 
 <h2 id="preprints" class="pub-subsection-title">Preprints <span class="pub-subsection-count">11</span></h2>
 
+<div class="pub-scroll">
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
@@ -864,6 +912,7 @@
 <a href="#" class="btn-link btn-bib" data-bib-key="yu2026atomsdproceduralatomguidedselfdistillation"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2610.26926.json)](https://arxiv.org/abs/2610.26926)
   </div>
+</div>
 </div>
 
 
