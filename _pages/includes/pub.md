@@ -234,6 +234,7 @@
 
   /* ===== Publications 分组滚动框（对齐活动图样式）===== */
   .pub-scroll {
+    position: relative;
     max-height: 660px;
     overflow-y: auto;
     padding: 4px 18px;
@@ -243,6 +244,10 @@
     background: #fff;
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 6px 14px rgba(0, 0, 0, 0.04);
     scrollbar-width: thin;
+  }
+
+  .pub-scroll .paper-box-image > div {
+    position: relative;
   }
 
   .pub-scroll::-webkit-scrollbar {
