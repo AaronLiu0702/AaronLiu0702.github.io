@@ -232,7 +232,7 @@
     }
   }
 
-  /* ===== Publications 分组滚动框（对齐活动图样式）===== */
+  /* ===== Publications 分组滚动框（对齐 News 浅灰背景与圆角阴影样式）===== */
   .pub-scroll {
     position: relative;
     max-height: 645px;
@@ -241,8 +241,8 @@
     margin-bottom: 1.5em;
     border: 1px solid #eaeaea;
     border-radius: 12px;
-    background: #fff;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 6px 14px rgba(0, 0, 0, 0.04);
+    background: #f9f9f9;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.04);
     scrollbar-width: thin;
   }
 
@@ -265,6 +265,7 @@
 
   .pub-scroll .paper-box {
     padding: 1.4em 0;
+    border-bottom-color: #e8e8e8;
   }
 
   .pub-scroll .paper-box:first-child {
