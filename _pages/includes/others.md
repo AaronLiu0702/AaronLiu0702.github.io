@@ -15,6 +15,7 @@
 
 
 # 🎫 Academic Activities
+- **2026.11**, Beijing, **AntGroup Ant-Star** Academic Open Day.
 - **2026.09**, Beijing, **"B-UP"** Top Talent Program of Bilibili.
 - **2026.07**, Seoul, **"Qingyun, UBIQuent, Apex Intelligence Talent Dinner"** at ICML 2026.
 - **2026.05**, Wuhan, **"AI Talent Corner"** at VALSE 2026.
