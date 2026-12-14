@@ -178,6 +178,59 @@
     font-weight: 700;
     line-height: 1.4;
   }
+
+  /* ===== 论文配图悬停放大预览 ===== */
+  .pub-zoom-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+  }
+
+  .pub-zoom-overlay.is-visible {
+    opacity: 1;
+  }
+
+  .pub-zoom-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 18, 30, 0.45);
+    backdrop-filter: blur(2px);
+  }
+
+  .pub-zoom-overlay img {
+    position: relative;
+    width: 50vw;
+    max-width: 1100px;
+    max-height: 88vh;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+    transform: scale(0.96);
+    transition: transform 0.18s ease;
+  }
+
+  .pub-zoom-overlay.is-visible img {
+    transform: scale(1);
+  }
+
+  .paper-box-image img.is-zoom-source {
+    cursor: zoom-in;
+  }
+
+  @media (hover: none), (prefers-reduced-motion: reduce) {
+    .pub-zoom-overlay {
+      display: none;
+    }
+  }
   </style>
 
 # 🔥 News
