@@ -206,9 +206,9 @@
 
   .pub-zoom-overlay img {
     position: relative;
-    width: 50vw;
-    max-width: 1100px;
-    max-height: 88vh;
+    width: 62vw;
+    max-width: 1450px;
+    max-height: 90vh;
     height: auto;
     object-fit: contain;
     border-radius: 12px;
