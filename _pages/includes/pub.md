@@ -151,6 +151,33 @@
     padding: 1px 6px;
     margin-right: 1px;
   }
+
+  .pub-subsection-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-left: 4px solid #4285F4;
+    padding-left: 12px;
+    margin: 1.4em 0 1em;
+    color: #333;
+    font-size: 1.25em;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .pub-subsection-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.6em;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: #E8F0FE;
+    color: #1A73E8;
+    font-size: 0.78em;
+    font-weight: 700;
+    line-height: 1.4;
+  }
   </style>
 
 # 🔥 News
@@ -218,6 +245,8 @@
 
 
 # 📝 Publications 
+
+<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">8</span></h2>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -393,7 +422,96 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        AAAI 2027 (CCF-A)
+      </div>
+      <a href="https://arxiv.org/abs/2607.14327"><img src='images/PReM.png' alt="sym" width="100%"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  
+  **<img src="../images/alibaba.svg" alt="icon" style="height:30px; vertical-align:middle;"> PReM: Learning What to Preserve and When to Refresh for Context Compression.**  
+  
+  🧑‍💻 Bohan Yu*, Lei Shen*, Chenxi Zhou, Chen Han, <ins>**Junlin Liu**</ins>, Wenbo Su, Yu Cheng, Bo Zheng.
+  <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
+  <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
+    <span class="paper-topic">Long-Context LLM</span>
+    <span class="paper-topic">Context Compression</span>
+    <span class="paper-topic">LLM Memory</span>
+  </div>
+[<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.14327){:.btn-link .btn-paper}
+[<img src="images/icon/github.svg" alt=""> Code](){:.btn-link .btn-code}
+<a href="#" class="btn-link btn-bib" data-bib-key="yu2026prem"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
+[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.14327.json)](https://arxiv.org/abs/2607.14327)
+  </div>
+</div>
+
+
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
+        ICONIP 2026
+      </div>
+      <a href="https://arxiv.org/abs/2609.11155"><img src='images/DRG-MAPPO.png' alt="sym" width="100%"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  
+  **<img src="../images/ucas.svg" alt="icon" style="height:25px; vertical-align:middle;"> DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-Agent Reinforcement Learning for Cooperative Air Combat.**  
+  
+  🧑‍💻 <ins>**Junlin Liu**</ins>, Yang Gao, Chengwei Li, Hui Chang, Xinchen Zhang, Zhijun Zhao, Hao Zhao.
+  <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">International Conference on Neural Information Processing, 2026. (Oral)</span>**
+  <div class="paper-topics">
+    <span class="paper-topic">Reinforcement Learning</span>
+    <span class="paper-topic">Multi-Agent System</span>
+    <span class="paper-topic">Agent Collaboration and Game</span>
+  </div>
+  [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2609.11155){:.btn-link .btn-paper}
+  [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2609.11155){:.btn-link .btn-hf}
+  <a href="#" class="btn-link btn-bib" data-bib-key="liu2026drg"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
+  </div>
+</div>
+
+
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
+        IJCNN 2026
+      </div>
+      <a href="https://arxiv.org/abs/2605.25091"><img src='images/ACE-MAPPO.png' alt="sym" width="100%"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  
+  **<img src="../images/ucas.svg" alt="icon" style="height:25px; vertical-align:middle;"> Evolutionary Enhanced Multi-Agent Reinforcement Learning for Cooperative Air Combat.**  
+  🧑‍💻 Chengwei Li*, <ins>**Junlin Liu***</ins>, Yang Gao, Hui Chang, Xinchen Zhang, Hao Zhao.
+  <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">International Joint Conference on Neural Networks, 2026.</span>**
+  <div class="paper-topics">
+    <span class="paper-topic">Reinforcement Learning</span>
+    <span class="paper-topic">Multi-Agent System</span>
+    <span class="paper-topic">Agent Collaboration and Game</span>
+  </div>
+  [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2605.25091){:.btn-link .btn-paper}
+  <a href="#" class="btn-link btn-bib" data-bib-key="li2026evolutionary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
+  </div>
+</div>
+
+
+
+<h2 id="preprints" class="pub-subsection-title">Preprints <span class="pub-subsection-count">11</span></h2>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
+        ACL 2027 (Under Review)
       </div>
       <img src='images/paper_overview/HarnessOpt.png' alt="sym" width="100%">
     </div>
@@ -565,7 +683,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (Under Review)
+        ACL 2027 (Under Review)
       </div>
       <a href="https://arxiv.org/abs/2608.12996"><img src='images/paper_overview/ATOBench.png' alt="sym" width="100%"></a>
     </div>
@@ -585,37 +703,6 @@
 [<img src="images/icon/github.svg" alt=""> Code](https://github.com/daxtar2/ATOBench){:.btn-link .btn-code}
 <a href="#" class="btn-link btn-bib" data-bib-key="chen2026atobench"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2608.12996.json)](https://arxiv.org/abs/2608.12996)
-  </div>
-</div>
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        AAAI 2027 (CCF-A)
-      </div>
-      <a href="https://arxiv.org/abs/2607.14327"><img src='images/PReM.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/alibaba.svg" alt="icon" style="height:30px; vertical-align:middle;"> PReM: Learning What to Preserve and When to Refresh for Context Compression.**  
-  
-  🧑‍💻 Bohan Yu*, Lei Shen*, Chenxi Zhou, Chen Han, <ins>**Junlin Liu**</ins>, Wenbo Su, Yu Cheng, Bo Zheng.
-  <br>
-  🏛️ **<span style="color: rgb(165, 28, 48);">The 41st Annual AAAI Conference on Artificial Intelligence, 2027.</span>**
-  <div class="paper-topics">
-    <span class="paper-topic"><b>CCF-A</b></span>
-    <span class="paper-topic">Long-Context LLM</span>
-    <span class="paper-topic">Context Compression</span>
-    <span class="paper-topic">LLM Memory</span>
-  </div>
-[<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.14327){:.btn-link .btn-paper}
-[<img src="images/icon/github.svg" alt=""> Code](){:.btn-link .btn-code}
-<a href="#" class="btn-link btn-bib" data-bib-key="yu2026prem"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
-[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.14327.json)](https://arxiv.org/abs/2607.14327)
   </div>
 </div>
 
@@ -723,64 +810,6 @@
 [<img src="images/icon/github.svg" alt=""> Code](https://github.com/SharkSpicy-NLP/AtomSD){:.btn-link .btn-code}
 <a href="#" class="btn-link btn-bib" data-bib-key="yu2026atomsdproceduralatomguidedselfdistillation"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2610.26926.json)](https://arxiv.org/abs/2610.26926)
-  </div>
-</div>
-
-
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICONIP 2026
-      </div>
-      <a href="https://arxiv.org/abs/2609.11155"><img src='images/DRG-MAPPO.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/ucas.svg" alt="icon" style="height:25px; vertical-align:middle;"> DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-Agent Reinforcement Learning for Cooperative Air Combat.**  
-  
-  🧑‍💻 <ins>**Junlin Liu**</ins>, Yang Gao, Chengwei Li, Hui Chang, Xinchen Zhang, Zhijun Zhao, Hao Zhao.
-  <br>
-  🏛️ **<span style="color: rgb(165, 28, 48);">International Conference on Neural Information Processing, 2026. (Oral)</span>**
-  <div class="paper-topics">
-    <span class="paper-topic">Reinforcement Learning</span>
-    <span class="paper-topic">Multi-Agent System</span>
-    <span class="paper-topic">Agent Collaboration and Game</span>
-  </div>
-  [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2609.11155){:.btn-link .btn-paper}
-  [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2609.11155){:.btn-link .btn-hf}
-  <a href="#" class="btn-link btn-bib" data-bib-key="liu2026drg"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
-  </div>
-</div>
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        IJCNN 2026
-      </div>
-      <a href="https://arxiv.org/abs/2605.25091"><img src='images/ACE-MAPPO.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/ucas.svg" alt="icon" style="height:25px; vertical-align:middle;"> Evolutionary Enhanced Multi-Agent Reinforcement Learning for Cooperative Air Combat.**  
-  🧑‍💻 Chengwei Li*, <ins>**Junlin Liu***</ins>, Yang Gao, Hui Chang, Xinchen Zhang, Hao Zhao.
-  <br>
-  🏛️ **<span style="color: rgb(165, 28, 48);">International Joint Conference on Neural Networks, 2026.</span>**
-  <div class="paper-topics">
-    <span class="paper-topic">Reinforcement Learning</span>
-    <span class="paper-topic">Multi-Agent System</span>
-    <span class="paper-topic">Agent Collaboration and Game</span>
-  </div>
-  [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2605.25091){:.btn-link .btn-paper}
-  <a href="#" class="btn-link btn-bib" data-bib-key="li2026evolutionary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
   </div>
 </div>
 
