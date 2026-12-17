@@ -287,6 +287,7 @@
 # 🔥 News
 
 <div class="news-scroll" markdown="1">
+  - **2026.12:**  🎉  One paper has been accepted by **<span style="color:red">ICLR 2027</span>**! See you in San Francisco 🇺🇸! [CreativeBench2.0](https://openreview.net/forum?id=l9Zt4H8wXT){:.btn-link .btn-paper}
   - **2026.12:**  🎉  Five papers have been accepted by **<span style="color:red">AAAI 2027</span>**! See you in Montreal 🇨🇦! [MAPD](https://arxiv.org/abs/2607.24280){:.btn-link .btn-paper} [General365](https://general365.github.io/){:.btn-link .btn-paper} [CRPO](https://arxiv.org/abs/2607.28026){:.btn-link .btn-paper} [DecoEvo](https://arxiv.org/abs/2607.25675){:.btn-link .btn-paper} [PReM](https://arxiv.org/abs/2607.14327){:.btn-link .btn-paper}
   - **2026.11:**  🥂  Invited to AntGroup **<span style="color:red">Ant-Star</span>** Academic Open Day! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/mb67NROUDAmB0QtQtRm80A){:.btn-link .btn-blog}
   - **2026.11:**  🚀  [**Ling-3.2-Air**](https://x.com/AntLingAGI/status/2124891223597240338) (124B-A5B, multimodal) is released! So proud to have contributed to it! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g){:.btn-link .btn-blog} [<img src="images/icon/x.svg" alt="">](https://x.com/AntLingAGI/status/2124891223597240338){:.btn-link .btn-x} [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/inclusionAI/Ling-3.2-air){:.btn-link .btn-hf} [<img src='images/icon/modelscope.svg' alt=""> MS](https://modelscope.cn/models/inclusionAI/Ling-3.2-air){:.btn-link .btn-ms}
@@ -350,7 +351,7 @@
 
 # 📝 Publications 
 
-<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">8</span></h2>
+<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">9</span></h2>
 
 <div class="pub-scroll">
 <div class='paper-box'>
@@ -558,6 +559,34 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
+        ICLR 2027 (CCF-A)
+      </div>
+      <a href="https://openreview.net/forum?id=l9Zt4H8wXT"><img src='images/paper_overview/CreativeBench.png' alt="sym" width="100%"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  
+  **<img src="../images/longcat.svg" alt="icon" style="height:25px; vertical-align:middle;"> CreativeBench2.0: Benchmarking Creative Method Discovery and Foresight Toward Recursive Self-Improvement.**  
+  
+  🧑‍💻 Zihan Wang, Chenxu Zhang, Linji Hao, Zhengzhou Cai, Jinyang Wu, Zhiyuan Yao, Zhengxi Lu, Chengcheng Han, Yueqing Sun, Huichi Zhou, <ins>**Junlin Liu**</ins>, Xierui SONG, Yujiu Yang.
+  <br>
+  🏛️ **<span style="color: rgb(165, 28, 48);">The 15th International Conference on Learning Representations, 2027.</span>**
+  <div class="paper-topics">
+    <span class="paper-topic"><b>CCF-A</b></span>
+    <span class="paper-topic">Agent Evaluation</span>
+    <span class="paper-topic">Recursive Self-Improvement</span>
+    <span class="paper-topic">Real-World Interaction</span>
+  </div>
+[<img src="images/icon/paper.svg" alt=""> Paper](https://openreview.net/forum?id=l9Zt4H8wXT){:.btn-link .btn-paper}
+  </div>
+</div>
+
+
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
         ICONIP 2026
       </div>
       <a href="https://arxiv.org/abs/2609.11155"><img src='images/DRG-MAPPO.png' alt="sym" width="100%"></a>
@@ -611,7 +640,7 @@
 
 
 
-<h2 id="preprints" class="pub-subsection-title">Preprints <span class="pub-subsection-count">11</span></h2>
+<h2 id="preprints" class="pub-subsection-title">Preprints <span class="pub-subsection-count">10</span></h2>
 
 <div class="pub-scroll">
 <div class='paper-box'>
@@ -722,32 +751,6 @@
 [<img src="images/icon/link.svg" alt=""> ProjectPage](https://1997-hank-wu.github.io/ClawTrack-Leaderboard/){:.btn-link .btn-home}
 <a href="#" class="btn-link btn-bib" data-bib-key="wu2026clawtrack"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.28037.json)](https://arxiv.org/abs/2607.28037)
-  </div>
-</div>
-
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICLR 2027 (Under Review)
-      </div>
-      <a href=""><img src='images/paper_overview/CreativeBench.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/longcat.svg" alt="icon" style="height:25px; vertical-align:middle;"> CreativeBench2.0: Benchmarking Creative Method Discovery and Foresight Toward Recursive Self-Improvement.**  
-  
-  🧑‍💻 Zihan Wang, Chenxu Zhang, Linji Hao, Zhengzhou Cai, Jinyang Wu, Zhiyuan Yao, Zhengxi Lu, Chengcheng Han, Yueqing Sun, Huichi Zhou, <ins>**Junlin Liu**</ins>, Xierui SONG, Yujiu Yang.
-  <br>
-  <div class="paper-topics">
-    <span class="paper-topic">Agent Evaluation</span>
-    <span class="paper-topic">Recursive Self-Improvement</span>
-    <span class="paper-topic">Real-World Interaction</span>
-  </div>
   </div>
 </div>
 
