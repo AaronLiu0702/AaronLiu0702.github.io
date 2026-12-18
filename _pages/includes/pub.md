@@ -155,6 +155,7 @@
   .pub-subsection-title {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 10px;
     border-left: 4px solid #4285F4;
     padding-left: 12px;
@@ -177,6 +178,28 @@
     font-size: 0.78em;
     font-weight: 700;
     line-height: 1.4;
+  }
+
+  .pub-venue-summary {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-left: 2px;
+  }
+
+  .pub-venue-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 8px;
+    border-radius: 6px;
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #B91C1C;
+    font-size: 0.68em;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
   }
 
   /* ===== 论文配图悬停放大预览 ===== */
@@ -351,7 +374,7 @@
 
 # 📝 Publications 
 
-<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">9</span></h2>
+<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">9</span><span class="pub-venue-summary"><span class="pub-venue-tag">AAAI×5</span><span class="pub-venue-tag">ACL×1</span><span class="pub-venue-tag">ICLR×1</span></span></h2>
 
 <div class="pub-scroll">
 <div class='paper-box'>
