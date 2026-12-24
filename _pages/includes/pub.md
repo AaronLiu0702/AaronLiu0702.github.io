@@ -407,10 +407,8 @@
   </div>
   
 [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.24280){:.btn-link .btn-paper}
-[<img src="images/icon/github.svg" alt=""> Code](https://github.com/AaronLiu0702/MAPD){:.btn-link .btn-code}
 [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2607.24280){:.btn-link .btn-hf}
 <a href="#" class="btn-link btn-bib" data-bib-key="liu2026proprietary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
-[![Stars](https://img.shields.io/github/stars/AaronLiu0702/MAPD?style=flat&label=Stars)](https://github.com/AaronLiu0702/MAPD)
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.24280.json)](https://arxiv.org/abs/2607.24280)
   </div>
 </div>
@@ -508,7 +506,9 @@
     <span class="paper-topic">Contrastive Policy Optimization</span>
   </div>
 [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.28026){:.btn-link .btn-paper}
+[<img src="images/icon/github.svg" alt=""> Code](https://github.com/ccloud0525/CRPO){:.btn-link .btn-code}
 <a href="#" class="btn-link btn-bib" data-bib-key="wu2026contrastive"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
+[![Stars](https://img.shields.io/github/stars/ccloud0525/CRPO?style=flat&label=Stars)](https://github.com/ccloud0525/CRPO)
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2607.28026.json)](https://arxiv.org/abs/2607.28026)
   </div>
 </div>
