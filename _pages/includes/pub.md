@@ -671,7 +671,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ACL 2027 (Under Review)
+        Preprint
       </div>
       <img src='images/paper_overview/HarnessOpt.png' alt="sym" width="100%">
     </div>
@@ -696,7 +696,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICLR 2027 (Under Review)
+        Preprint
       </div>
       <a href="https://arxiv.org/abs/2607.25675"><img src='images/paper_overview/Onepred.png' alt="sym" width="100%"></a>
     </div>
@@ -726,7 +726,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICLR 2027 (Under Review)
+        Preprint
       </div>
       <a href="https://arxiv.org/abs/2608.01837"><img src='images/paper_overview/PCSD.png' alt="sym" width="100%"></a>
     </div>
@@ -755,7 +755,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ACL 2027 (Under Review)
+        Preprint
       </div>
       <a href="https://arxiv.org/abs/2607.28037"><img src='images/paper_overview/ClawTrack.png' alt="sym" width="100%"></a>
     </div>
@@ -786,7 +786,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICLR 2027 (Under Review)
+        Preprint
       </div>
       <a href="https://arxiv.org/pdf/2607.19747"><img src='images/paper_overview/Rubric_set.png' alt="sym" width="100%"></a>
     </div>
@@ -817,7 +817,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ACL 2027 (Under Review)
+        Preprint
       </div>
       <a href="https://arxiv.org/abs/2608.12996"><img src='images/paper_overview/ATOBench.png' alt="sym" width="100%"></a>
     </div>
@@ -846,7 +846,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ACL 2027 (Under Review)
+        Preprint
       </div>
       <img src='images/paper_overview/HalluAgent.png' alt="sym" width="100%">
     </div>
@@ -871,7 +871,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICLR 2027 (Under Review)
+        Preprint
       </div>
       <a href=""><img src='images/paper_overview/LRR.png' alt="sym" width="100%"></a>
     </div>
@@ -897,7 +897,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        CVPR 2027 (Under Review)
+        Preprint
       </div>
       <img src='images/paper_overview/SAW.png' alt="sym" width="100%">
     </div>
@@ -923,7 +923,7 @@
   <div class='paper-box-image'>
     <div>
       <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ACL 2027 (Under Review)
+        Preprint
       </div>
       <a href="https://arxiv.org/abs/2610.26926"><img src='images/paper_overview/AtomSD.png' alt="sym" width="100%"></a>
     </div>
