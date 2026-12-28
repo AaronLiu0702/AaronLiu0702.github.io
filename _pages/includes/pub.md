@@ -310,6 +310,7 @@
 # 🔥 News
 
 <div class="news-scroll" markdown="1">
+  - **2026.12:**  🚀  [**Ling-3.3-Flash**](https://huggingface.co/inclusionAI/Ling-3.3-flash) (560B-A25B, multimodal) is released! So proud to have contributed to it! [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/inclusionAI/Ling-3.3-flash){:.btn-link .btn-hf} [<img src='images/icon/modelscope.svg' alt=""> MS](https://modelscope.cn/models/inclusionAI/Ling-3.3-flash){:.btn-link .btn-ms}
   - **2026.12:**  🎉  One paper has been accepted by **<span style="color:red">ICLR 2027</span>**! See you in San Francisco 🇺🇸! [CreativeBench2.0](https://openreview.net/forum?id=l9Zt4H8wXT){:.btn-link .btn-paper}
   - **2026.12:**  🎉  Five papers have been accepted by **<span style="color:red">AAAI 2027</span>**! See you in Montreal 🇨🇦! [MAPD](https://arxiv.org/abs/2607.24280){:.btn-link .btn-paper} [General365](https://general365.github.io/){:.btn-link .btn-paper} [CRPO](https://arxiv.org/abs/2607.28026){:.btn-link .btn-paper} [DecoEvo](https://arxiv.org/abs/2607.25675){:.btn-link .btn-paper} [PReM](https://arxiv.org/abs/2607.14327){:.btn-link .btn-paper}
   - **2026.11:**  🥂  Invited to AntGroup **<span style="color:red">Ant-Star</span>** Academic Open Day! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/mb67NROUDAmB0QtQtRm80A){:.btn-link .btn-blog}
@@ -340,7 +341,7 @@
 
 - **2026.09 – Present｜ <img src="../images/icon/antgroup-full.svg" alt="icon" style="height:30px; vertical-align:middle;">   AntGroup, <img src="../images/icon/ling.svg" alt="icon" style="height:25px; vertical-align:middle;"> Ling Foundation LLM Team. <span style="color:red">(Ant-Star Plan-A Program)</span>**
   - I work on enhancing the agentic search capability of Ling series models, improving performance on benchmarks such as [**Draco**](https://arxiv.org/pdf/2602.11685) and [**WideSearch**](https://arxiv.org/pdf/2508.07999) through data synthesis and distillation, supervised fine-tuning, and agentic RL.
-  - <a href="https://huggingface.co/inclusionAI" class="btn-link model-release-label">🚀 Model Releases</a> [**Ling-3.2-Flash**](https://huggingface.co/inclusionAI/Ling-3.2-flash)/[**Air**](https://huggingface.co/inclusionAI/Ling-3.2-air), [**Ling-3.1-Flash-1019**](https://huggingface.co/inclusionAI/Ling-3.1-flash-1019), [**Ling-3.1-Flash**](https://huggingface.co/inclusionAI/Ling-3.1-flash).
+  - <a href="https://huggingface.co/inclusionAI" class="btn-link model-release-label">🚀 Model Releases</a> [**Ling-3.3-Flash**](https://huggingface.co/inclusionAI/Ling-3.3-flash), [**Ling-3.2-Flash**](https://huggingface.co/inclusionAI/Ling-3.2-flash)/[**Air**](https://huggingface.co/inclusionAI/Ling-3.2-air), [**Ling-3.1-Flash-1019**](https://huggingface.co/inclusionAI/Ling-3.1-flash-1019), [**Ling-3.1-Flash**](https://huggingface.co/inclusionAI/Ling-3.1-flash).
   - Mentor: [**YangYang Hou**](https://scholar.google.com.hk/citations?hl=en&user=jhvR-JIAAAAJ), [**XingYu Lu**](https://scholar.google.com.hk/citations?hl=en&user=Dq9kHGwAAAAJ).
 
 
