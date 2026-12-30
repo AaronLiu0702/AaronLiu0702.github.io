@@ -319,12 +319,10 @@
   - **2026.10:**  🚀  [**Ling-3.1-Flash**](https://x.com/AntLingAGI/status/2110390124743970952) (560B-A25B) is released! So proud to have contributed to it! [<img src="images/icon/WeChat.png" alt=""> Blog](https://mp.weixin.qq.com/s/TX7sgK4Fe6951UJ2qWjCug){:.btn-link .btn-blog} [<img src="images/icon/x.svg" alt="">](https://x.com/AntLingAGI/status/2110390124743970952){:.btn-link .btn-x} [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/inclusionAI/Ling-3.1-flash){:.btn-link .btn-hf} [<img src='images/icon/modelscope.svg' alt=""> MS](https://modelscope.cn/models/inclusionAI/Ling-3.1-flash){:.btn-link .btn-ms}
   - **2026.09:**  🥂  Invited to Bilibili **<span style="color:red">"B-UP" Talent Program</span>** Networking Event!
   - **2026.09:**  🌟  Joined the [**Ling Foundation LLM Team**](https://www.ant-ling.com/zh/) at 🐜 [**AntGroup**](https://www.antgroup.com/) as a Research Intern through the [**<span style="color:red">Ant-Star Plan-A Program</span>**](https://talent.antgroup.com/ant-star)!
-  - **2026.08:**  🎉  One paper has been accepted by **ICONIP 2026**! See you in Sydney 🇦🇺! [DRG-MAPPO](https://arxiv.org/abs/2609.11155){:.btn-link .btn-paper}
   - **2026.07:**  ✈️  I was honored to be invited to participate in the **<span style="color:red">Qingyun|UBIQuent|Apex Intelligence Talent Dinner</span>** at ICML 2026!
   - **2026.05:**  ✈️  I was honored to be invited to participate in the **"AI Talent Corner"** at VALSE 2026!
   - **2026.04:**  🧩  We released [**General365**](https://general365.github.io/), advancing LLM reasoning beyond domain-specific tasks toward general real-world scenarios.
   - **2026.04:**  🎉  One paper has been accepted by **<span style="color:red">ACL 2026</span>**! See you in San Diego 🇺🇸! [AMO-Bench](https://amo-bench.github.io/){:.btn-link .btn-paper}
-  - **2026.03:**  🎉  One paper has been accepted by **IJCNN 2026**! See you in Maastricht 🇳🇱! [ACE-MAPPO](https://arxiv.org/abs/2605.25091v1){:.btn-link .btn-paper}
   - **2026.03:**  🥂  I was honored to be invited to participate in the **<span style="color:red">Tencent QingYun Talent Program</span>**! “Stars of the Future”
   - **2025.06:**  🎉  I received my B.E. degree from Sichuan Agricultural University (SICAU), awarded the Outstanding Graduate and Outstanding Thesis Award, ranking <strong style="color: red;">1<sup>st</sup>/198</strong> in overall GPA for three years (2022-2025) !  🌟🌟[<img src="images/icon/WeChat.png" alt=""> Student Spotlight](https://mp.weixin.qq.com/s/M3Csv3M7xnbveIlspLem6w){:.btn-link .btn-blog}🌟🌟
 </div>
@@ -375,7 +373,7 @@
 
 # 📝 Publications 
 
-<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">9</span><span class="pub-venue-summary"><span class="pub-venue-tag">AAAI×5</span><span class="pub-venue-tag">ACL×1</span><span class="pub-venue-tag">ICLR×1</span></span></h2>
+<h2 id="accepted-papers" class="pub-subsection-title">Accepted Papers <span class="pub-subsection-count">7</span><span class="pub-venue-summary"><span class="pub-venue-tag">AAAI×5</span><span class="pub-venue-tag">ACL×1</span><span class="pub-venue-tag">ICLR×1</span></span></h2>
 
 <div class="pub-scroll">
 <div class='paper-box'>
@@ -595,62 +593,6 @@
     <span class="paper-topic">Real-World Interaction</span>
   </div>
 [<img src="images/icon/paper.svg" alt=""> Paper](https://openreview.net/forum?id=l9Zt4H8wXT){:.btn-link .btn-paper}
-  </div>
-</div>
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        ICONIP 2026
-      </div>
-      <a href="https://arxiv.org/abs/2609.11155"><img src='images/DRG-MAPPO.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/ucas.svg" alt="icon" style="height:25px; vertical-align:middle;"> DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-Agent Reinforcement Learning for Cooperative Air Combat.**  
-  
-  🧑‍💻 <ins>**Junlin Liu**</ins>, Yang Gao, Chengwei Li, Hui Chang, Xinchen Zhang, Zhijun Zhao, Hao Zhao.
-  <br>
-  🏛️ **<span style="color: rgb(165, 28, 48);">International Conference on Neural Information Processing, 2026. (Oral)</span>**
-  <div class="paper-topics">
-    <span class="paper-topic">Reinforcement Learning</span>
-    <span class="paper-topic">Multi-Agent System</span>
-    <span class="paper-topic">Agent Collaboration and Game</span>
-  </div>
-  [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2609.11155){:.btn-link .btn-paper}
-  [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2609.11155){:.btn-link .btn-hf}
-  <a href="#" class="btn-link btn-bib" data-bib-key="liu2026drg"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
-  </div>
-</div>
-
-
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
-        IJCNN 2026
-      </div>
-      <a href="https://arxiv.org/abs/2605.25091"><img src='images/ACE-MAPPO.png' alt="sym" width="100%"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-  
-  **<img src="../images/ucas.svg" alt="icon" style="height:25px; vertical-align:middle;"> Evolutionary Enhanced Multi-Agent Reinforcement Learning for Cooperative Air Combat.**  
-  🧑‍💻 Chengwei Li*, <ins>**Junlin Liu***</ins>, Yang Gao, Hui Chang, Xinchen Zhang, Hao Zhao.
-  <br>
-  🏛️ **<span style="color: rgb(165, 28, 48);">International Joint Conference on Neural Networks, 2026.</span>**
-  <div class="paper-topics">
-    <span class="paper-topic">Reinforcement Learning</span>
-    <span class="paper-topic">Multi-Agent System</span>
-    <span class="paper-topic">Agent Collaboration and Game</span>
-  </div>
-  [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2605.25091){:.btn-link .btn-paper}
-  <a href="#" class="btn-link btn-bib" data-bib-key="li2026evolutionary"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
   </div>
 </div>
 </div>
