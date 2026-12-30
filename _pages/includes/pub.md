@@ -755,7 +755,7 @@
   </div>
   <div class='paper-box-text' markdown="1">
   
-  **<img src="../images/icon/meituan.svg" alt="icon" style="height:22px; vertical-align:middle;"> Look to the End: Anticipating Learning Dynamics for Self-Improving Language Models.**  
+  **<img src="../images/icon/bytedance.svg" alt="icon" style="height:22px; vertical-align:middle;"> Look to the End: Anticipating Learning Dynamics for Self-Improving Language Models.**  
   
   🧑‍💻 Binjia Zhou, Zhixin Wang, <ins>**Junlin Liu**</ins>, Haiyang Yu, Gengyuan Liu, Xu Ji, Zhipeng Liu, Xiangtai Li, Jiacong Wang.
   <br>
