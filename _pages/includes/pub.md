@@ -398,13 +398,6 @@
     <span class="paper-topic"><b>CCF-A</b></span>
     <span class="paper-topic">Agentic Search</span>
     <span class="paper-topic">On-Policy Self-Distillation</span>
-    <span class="paper-topic">Multi-Agent Systems</span>
-     <a class="paper-badge"
-       href="https://huggingface.co/papers/2607.24280"
-       target="_blank"
-       rel="noopener noreferrer">
-      🤗 #3 Paper of the Day
-    </a>
   </div>
   
 [<img src="images/icon/paper.svg" alt=""> Paper](https://arxiv.org/abs/2607.24280){:.btn-link .btn-paper}
