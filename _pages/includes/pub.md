@@ -657,7 +657,7 @@
 
 
 
-<h2 id="preprints" class="pub-subsection-title">Preprints <span class="pub-subsection-count">10</span></h2>
+<h2 id="preprints" class="pub-subsection-title">Preprints <span class="pub-subsection-count">11</span></h2>
 
 <div class="pub-scroll">
 <div class='paper-box'>
@@ -739,6 +739,31 @@
 [<img src='images/icon/huggingface.svg' alt=""> HF](https://huggingface.co/papers/2608.01837){:.btn-link .btn-hf}
 <a href="#" class="btn-link btn-bib" data-bib-key="lv2026pcsd"><img src="images/icon/bibtex.svg" alt=""> BIB</a>
 [![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/AaronLiu0702/AaronLiu0702.github.io/main/badges/citations/2608.01837.json)](https://arxiv.org/abs/2608.01837)
+  </div>
+</div>
+
+
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge" style="background-color: rgb(231, 77, 60); color: white; font-weight: bold;">
+        Preprint
+      </div>
+      <img src='images/paper_overview/look_end.png' alt="sym" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+  
+  **<img src="../images/icon/meituan.svg" alt="icon" style="height:22px; vertical-align:middle;"> Look to the End: Anticipating Learning Dynamics for Self-Improving Language Models.**  
+  
+  🧑‍💻 Binjia Zhou, Zhixin Wang, <ins>**Junlin Liu**</ins>, Haiyang Yu, Gengyuan Liu, Xu Ji, Zhipeng Liu, Xiangtai Li, Jiacong Wang.
+  <br>
+  <div class="paper-topics">
+    <span class="paper-topic">Recursive Self-Improvement</span>
+    <span class="paper-topic">Reinforcement Learning</span>
+    <span class="paper-topic">Training Data Selection</span>
+  </div>
   </div>
 </div>
 
